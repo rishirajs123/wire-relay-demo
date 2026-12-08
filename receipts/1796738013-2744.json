@@ -1,0 +1,41 @@
+{
+ "schema": "gitbroker/receipt/v1",
+ "contract": "v0.0.4",
+ "ulid": "1796738013-2744",
+ "seq": 1,
+ "agent": "lease-A",
+ "atom": "call",
+ "decision": {
+  "fired": true,
+  "policy": "file-policy"
+ },
+ "call": {
+  "method": "POST",
+  "url": "http://127.0.0.1:7071/do"
+ },
+ "status": 200,
+ "latency_ms": 3,
+ "body_len": 372,
+ "body_digest": "592a5f74595216f9137a9367431dfe90bf51931a2e9f1534449d91681fd3c024",
+ "body": "{\"body\":\"{\\\"ok\\\": true, \\\"did\\\": \\\"wrote hello-from-A.txt\\\", \\\"by\\\": \\\"lease-A\\\", \\\"ts\\\": \\\"2026-12-08T13:53:36.001086Z\\\"}\",\"headers\":{\"Content-Type\":\"application/json\",\"Date\":\"Tue, 08 Dec 2026 13:53:36 GMT\",\"Server\":\"BaseHTTP/0.6 Python/3.12.3\"},\"latency_ms\":2,\"status\":200,\"witness\":{\"ledger_id\":1369,\"physics\":\"call\",\"replayable\":true,\"seen\":\"replayable frame #1369\"}}\n",
+ "headers": {
+  "Content-Length": "372",
+  "Content-Type": "application/json",
+  "X-8-Dms": "2",
+  "X-8-Focus-Seq": "0",
+  "X-8-Ledger": "1369",
+  "X-8-Physics": "call",
+  "X-8-Replayable": "true",
+  "X-8-Witness": "seen · replayable frame #1369 · call · 2ms · gaze→—"
+ },
+ "witness": {
+  "line": "seen · replayable frame #1369 · call · 2ms · gaze→—",
+  "ledger": "1369",
+  "dms": "2"
+ },
+ "processed_at": "2026-12-08T13:53:35Z",
+ "poller": {
+  "actor": "lease-A",
+  "host": "ubuntu-user"
+ }
+}
