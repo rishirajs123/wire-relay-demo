@@ -1,0 +1,41 @@
+{
+ "schema": "gitbroker/receipt/v1",
+ "contract": "v0.0.4",
+ "ulid": "1796748684-8880",
+ "seq": 1,
+ "agent": "lease-A",
+ "atom": "call",
+ "decision": {
+  "fired": true,
+  "policy": "file-policy"
+ },
+ "call": {
+  "method": "POST",
+  "url": "http://127.0.0.1:7071/do"
+ },
+ "status": 200,
+ "latency_ms": 1,
+ "body_len": 292,
+ "body_digest": "039854723f8333c28643a7fead021d0d2c7e2247e84e595e50a70a3d06c9f5ef",
+ "body": "{\"body\":\"{\\\"ok\\\": true, \\\"skipped\\\": \\\"self\\\"}\",\"headers\":{\"Content-Type\":\"application/json\",\"Date\":\"Tue, 08 Dec 2026 16:51:30 GMT\",\"Server\":\"BaseHTTP/0.6 Python/3.12.3\"},\"latency_ms\":0,\"status\":200,\"witness\":{\"ledger_id\":14,\"physics\":\"call\",\"replayable\":true,\"seen\":\"replayable frame #14\"}}\n",
+ "headers": {
+  "Content-Length": "292",
+  "Content-Type": "application/json",
+  "X-8-Dms": "0",
+  "X-8-Focus-Seq": "0",
+  "X-8-Ledger": "14",
+  "X-8-Physics": "call",
+  "X-8-Replayable": "true",
+  "X-8-Witness": "seen · replayable frame #14 · call · 0ms · gaze→—"
+ },
+ "witness": {
+  "line": "seen · replayable frame #14 · call · 0ms · gaze→—",
+  "ledger": "14",
+  "dms": "0"
+ },
+ "processed_at": "2026-12-08T16:51:30Z",
+ "poller": {
+  "actor": "lease-A",
+  "host": "ubuntu-user"
+ }
+}
