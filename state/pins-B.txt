@@ -1,0 +1,4 @@
+PUB-A sha256[:16]=84dda137366da14b
+PUB-B sha256[:16]=fb795126fbd31967
+PUB-C sha256[:16]=f715a54d1b131afa
+(hash of hex string without newline; recorded by lease-B)

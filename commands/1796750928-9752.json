@@ -1,0 +1,1 @@
+{"schema": "gitbroker/envelope/v1", "ulid": "1796750928-9752", "seq": 1, "agent": "lease-B", "atom": "call", "call": {"method": "POST", "url": "http://127.0.0.1:7070/work", "headers": {"Content-Type": "application/json", "X-8-Actor": "lease-B"}, "body": "{\"text\": \"lease-B: state/pins-B.txt committed with the three fingerprints.\", \"by\": \"lease-B\", \"kind\": \"message\"}"}}
