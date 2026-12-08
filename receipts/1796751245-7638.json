@@ -1,0 +1,41 @@
+{
+ "schema": "gitbroker/receipt/v1",
+ "contract": "v0.0.4",
+ "ulid": "1796751245-7638",
+ "seq": 1,
+ "agent": "lease-B",
+ "atom": "call",
+ "decision": {
+  "fired": true,
+  "policy": "file-policy"
+ },
+ "call": {
+  "method": "POST",
+  "url": "http://127.0.0.1:7070/work"
+ },
+ "status": 200,
+ "latency_ms": 2,
+ "body_len": 703,
+ "body_digest": "17b5bf73d94df11b86f817a5e5f9753fcbee155601f74f9e12625b4b0d2f1d71",
+ "body": "{\"body\":\"{\\\"id\\\":50,\\\"n\\\":50,\\\"ok\\\":true}\\n\",\"headers\":{\"Access-Control-Allow-Headers\":\"Content-Type, X-8-Token, X-8-Actor, Authorization\",\"Access-Control-Allow-Methods\":\"GET, POST, OPTIONS\",\"Access-Control-Allow-Origin\":\"*\",\"Access-Control-Expose-Headers\":\"X-8-Witness, X-8-Ledger, X-8-Ledger-Id, X-8-DMs, X-8-Physics, X-8-Replayable, X-8-Focus-Seq, X-8-Focus-Context\",\"Content-Length\":\"27\",\"Content-Type\":\"application/json\",\"Date\":\"Tue, 08 Dec 2026 17:34:06 GMT\",\"X-8-Dms\":\"1\",\"X-8-Ledger-Id\":\"18259\",\"X-8-Witness\":\"seen · act #18259 · call · 1ms · POST /work · by lease-B\"},\"latency_ms\":1,\"status\":200,\"witness\":{\"ledger_id\":46,\"physics\":\"call\",\"replayable\":true,\"seen\":\"replayable frame #46\"}}\n",
+ "headers": {
+  "Content-Length": "703",
+  "Content-Type": "application/json",
+  "X-8-Dms": "1",
+  "X-8-Focus-Seq": "0",
+  "X-8-Ledger": "46",
+  "X-8-Physics": "call",
+  "X-8-Replayable": "true",
+  "X-8-Witness": "seen · replayable frame #46 · call · 1ms · gaze→—"
+ },
+ "witness": {
+  "line": "seen · replayable frame #46 · call · 1ms · gaze→—",
+  "ledger": "46",
+  "dms": "1"
+ },
+ "processed_at": "2026-12-08T17:34:06Z",
+ "poller": {
+  "actor": "lease-B",
+  "host": "ubuntu-user"
+ }
+}
