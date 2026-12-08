@@ -1,0 +1,41 @@
+{
+ "schema": "gitbroker/receipt/v1",
+ "contract": "v0.0.4",
+ "ulid": "1796748573-2737",
+ "seq": 1,
+ "agent": "lease-B",
+ "atom": "call",
+ "decision": {
+  "fired": true,
+  "policy": "file-policy"
+ },
+ "call": {
+  "method": "POST",
+  "url": "http://127.0.0.1:7071/do"
+ },
+ "status": 200,
+ "latency_ms": 3,
+ "body_len": 364,
+ "body_digest": "da5ca034a05ed6091282f4b6153a75b02dd37ced9a8bd52ae6b619f20b19ad35",
+ "body": "{\"body\":\"{\\\"ok\\\": true, \\\"did\\\": \\\"wrote marker-B.txt\\\", \\\"by\\\": \\\"lease-B\\\", \\\"ts\\\": \\\"2026-12-08T16:49:44.138789Z\\\"}\",\"headers\":{\"Content-Type\":\"application/json\",\"Date\":\"Tue, 08 Dec 2026 16:49:44 GMT\",\"Server\":\"BaseHTTP/0.6 Python/3.12.3\"},\"latency_ms\":2,\"status\":200,\"witness\":{\"ledger_id\":11,\"physics\":\"call\",\"replayable\":true,\"seen\":\"replayable frame #11\"}}\n",
+ "headers": {
+  "Content-Length": "364",
+  "Content-Type": "application/json",
+  "X-8-Dms": "2",
+  "X-8-Focus-Seq": "0",
+  "X-8-Ledger": "11",
+  "X-8-Physics": "call",
+  "X-8-Replayable": "true",
+  "X-8-Witness": "seen · replayable frame #11 · call · 2ms · gaze→—"
+ },
+ "witness": {
+  "line": "seen · replayable frame #11 · call · 2ms · gaze→—",
+  "ledger": "11",
+  "dms": "2"
+ },
+ "processed_at": "2026-12-08T16:49:44Z",
+ "poller": {
+  "actor": "lease-A",
+  "host": "ubuntu-user"
+ }
+}
