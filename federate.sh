@@ -85,13 +85,14 @@ export ANTHROPIC_KEY_F='$KEYF'
 cd \$HOME/four-system
 while true; do
   if ! pgrep -x pilot >/dev/null 2>&1; then
-    gnome-terminal --geometry=104x56+962+27 -- bash -lc 'cd \$HOME/four-system; export ANTHROPIC_KEY_F='"'"'$KEYF'"'"'; exec ./pilot/.bin/pilot -provider anthropic -model claude-haiku-5-5 -key-env ANTHROPIC_KEY_F -name $ACTOR-pilot -yes -brood 90 -castle \$HOME/castle.json < \$HOME/pilot.fifo' >/dev/null 2>&1
+    gnome-terminal --geometry=104x56+962+27 -- bash -lc 'cd \$HOME/four-system; export ANTHROPIC_KEY_F='"'"'$KEYF'"'"'; exec ./pilot/.bin/pilot -provider anthropic -model claude-haiku-5-5 -key-env ANTHROPIC_KEY_F -name $ACTOR-pilot -yes -brood 90 -server \$HOME/four-system/http-mcp/.bin/http-mcp -castle \$HOME/castle.json < \$HOME/pilot.fifo' >/dev/null 2>&1
   fi
   sleep 15
 done
 WDEOF
 chmod +x ~/pilot-watchdog.sh
-pgrep -f 'pilot-watchdog.sh' >/dev/null 2>&1 || nohup bash ~/pilot-watchdog.sh >/dev/null 2>&1 &
+# watchdog disabled here — the caller launches the visible pilot via setsid for reliability
+true
 
 # --- nudge-daemon ---
 cat > ~/nudge-daemon.sh <<'NDEOF'
